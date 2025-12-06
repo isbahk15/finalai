@@ -1,0 +1,8 @@
+Attribute,Detail
+Project Name,AI-Powered Simple Todo List App
+Goal,"To create a foundational, single-page application (SPA) for task management, demonstrating the capability to generate a fully functional mini-app using AI tools."
+Target User,"Anyone needing a simple, fast, and persistent checklist."
+Technology Stack,"HTML5, CSS3 (Pure/Flexbox), Vanilla JavaScript (ES6+)"
+Key Features,"Task Creation, Task Deletion, Completion Toggle, Persistent Storage (Local Storage)."
+Deployment Target,GitHub Pages (static hosting).
+Success Metrics,"App successfully loads, allows adding/deleting tasks, and tasks persist upon browser refresh."
